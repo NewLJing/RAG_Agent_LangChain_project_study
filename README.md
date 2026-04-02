@@ -77,11 +77,11 @@
 
 - 克隆项目
 
-> git clone https://github.com/lhh737/Langchain-ReAct-Agent.git
+> git clone git@github.com:NewLJing/RAG_Agent_LangChain_project_study.git
 
 - 安装依赖
 
-> pip install -r requirements.txt
+> environment.yaml
 
 - 配置环境变量
 
