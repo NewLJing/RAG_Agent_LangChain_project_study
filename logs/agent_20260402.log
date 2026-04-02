@@ -1,0 +1,29 @@
+
+2026-04-02 20:52:20,071 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-02 20:52:20,072 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 介绍一下，Bad-MFL_A_Cross-Modality_Bi-Trigger_Backdoor_Attack_Against_Multimodal_Federated_Learning
+2026-04-02 20:52:22,690 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-02 20:52:22,691 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'Bad-MFL A Cross-Modality Bi-Trigger Backdoor Attack Against Multimodal Federated Learning'}
+2026-04-02 20:52:25,240 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-02 20:52:26,154 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-02 20:52:26,154 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | Bad-MFL是一种针对多模态联邦学习的跨模态双触发器后门攻击方法，通过在不同模态中分别植入触发器，实现对模型的隐蔽操控，从而在不影响主任务性能的前提下达成恶意目标。
+2026-04-02 20:54:37,630 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-02 20:54:37,631 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | Chai 等 - 2024 - Adaptive Backdoor Attacks Against Dataset Distillation for Federated Learning这一篇位置呢
+2026-04-02 20:54:39,913 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-02 20:54:39,915 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'Chai 等 - 2024 - Adaptive Backdoor Attacks Against Dataset Distillation for Federated Learning'}
+2026-04-02 20:54:42,645 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-02 20:54:43,546 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-02 20:54:43,546 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | Chai 等人在 2024 年提出了一种针对联邦学习中数据集蒸馏的自适应后门攻击方法，该方法能够根据蒸馏过程动态调整攻击策略，从而在保持模型效用的同时有效植入后门。
+2026-04-02 20:56:00,627 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-02 20:56:00,628 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这篇文章提供了几种攻击方法
+2026-04-02 20:56:11,085 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-02 20:56:11,087 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '攻击方法'}
+2026-04-02 20:56:13,442 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-02 20:56:13,629 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-02 20:56:13,631 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及具体的攻击方法。
+2026-04-02 20:56:55,240 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-02 20:56:55,240 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | Chai 等 - 2024 - Adaptive Backdoor Attacks Against Dataset Distillation for Federated Learning这一篇中提供了几种attack方法
+2026-04-02 20:57:01,624 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-02 20:57:01,624 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'Chai 等 - 2024 - Adaptive Backdoor Attacks Against Dataset Distillation for Federated Learning 攻击方法'}
+2026-04-02 20:57:06,376 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-02 20:57:08,016 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-02 20:57:08,016 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | Chai 等人在2024年提出的自适应后门攻击方法针对联邦学习中的数据集蒸馏过程，通过在蒸馏阶段注入恶意样本，使蒸馏后的合成数据携带后门触发器，从而在模型训练后对特定目标标签产生定向误分类，同时保持对正常样本的高准确率。该方法根据参与方的数据分布自适应调整攻击策略，提升后门在异构环境下的隐蔽性与有效性。
